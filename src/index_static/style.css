@@ -1,0 +1,119 @@
+:root {
+  --hero-gradient: linear-gradient(135deg, #172554 0%, #1d4ed8 55%, #0891b2 100%);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+.navbar {
+  backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--bs-body-bg) 92%, transparent);
+  border-bottom: 1px solid var(--bs-border-color);
+}
+
+.hero {
+  color: #fff;
+  background: var(--hero-gradient);
+  padding: clamp(4rem, 9vw, 7rem) 0;
+}
+
+.avatar {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border: 5px solid rgb(255 255 255 / 75%);
+  border-radius: 50%;
+  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 20%);
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-right: .5rem;
+  color: #fff;
+  font-size: 1.35rem;
+  text-decoration: none;
+  border: 1px solid rgb(255 255 255 / 45%);
+  border-radius: 50%;
+  transition: background-color .2s, transform .2s;
+}
+
+.social-links a:hover {
+  color: #172554;
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.section-space {
+  padding: 5rem 0;
+}
+
+.info-card,
+.project-card {
+  height: 100%;
+  background: var(--bs-tertiary-bg);
+  border: 1px solid var(--bs-border-color);
+  border-radius: 1rem;
+}
+
+.project-card {
+  overflow: hidden;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--bs-box-shadow-lg);
+}
+
+.project-card .card-img-top {
+  height: 210px;
+  object-fit: cover;
+}
+
+.project-card .card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card .project-actions {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.section-title {
+  font-weight: 700;
+  letter-spacing: -.03em;
+}
+
+footer {
+  border-top: 1px solid var(--bs-border-color);
+  background: var(--bs-tertiary-bg);
+}
+
+.theme-control {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+}
+
+.theme-control .form-check {
+  min-height: auto;
+  margin: 0;
+  padding-left: 2.5em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
